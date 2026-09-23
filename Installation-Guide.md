@@ -1,19 +1,42 @@
 # Installation Guide
 
-## Maven
+## Ensure Maven Central is used as repository
 
-Add the following repository and dependency to your `pom.xml`:
-
+### Maven
+Add this to `pom.xml`
 ```xml
+    <repositories>
+        <repository>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2</url>
+        </repository>
+    </repositories>
+```
 
-    <repository>
-        <id>github</id>
-        <url>https://maven.pkg.github.com/consler/LibreLauncherLib</url>
-    </repository>
+### Gradle
+Add this to `build.gradle`
+```groovy
+repositories {
+    mavenCentral()
+}
+```
 
-    <dependency>
-        <groupId>net.consler</groupId>
-        <artifactId>librelauncherlib</artifactId>
-        <version>1.1.3</version>
-    </dependency>
+## Add librelauncherlib as a dependency
+
+### Maven
+```xml
+    <dependencies>
+        <dependency>
+            <groupId>net.consler</groupId>
+            <artifactId>librelauncherlib</artifactId>
+            <version>1.2.0</version>
+        </dependency>
+    <dependencies>
+```
+
+### Gradle
+```groovy
+dependencies {
+    implementation 'net.consler:librelauncherlib:1.2.0'
+}
 ```
