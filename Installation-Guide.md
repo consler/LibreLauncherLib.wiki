@@ -1,7 +1,7 @@
 # Installation Guide
 
-## Ensure Maven Central is used as repository
-
+## Repository
+Ensure Maven Central is used as the repository
 ### Maven
 Add this to `pom.xml`
 ```xml
@@ -21,8 +21,8 @@ repositories {
 }
 ```
 
-## Add librelauncherlib as a dependency
-
+## Dependency
+Add librelauncherlib as a dependency
 ### Maven
 ```xml
     <dependencies>
